@@ -1,6 +1,6 @@
 Trying to make sense of accumulation scheme in [[ProtoStar]].
 
-The big scary formula in Figure 3 is trying to show how to calculate vectors $\mathbf{e}$ and $[\mathbf{e}_j]_{j=1}^{d-1}$. To understand how it's constructed, we take the "relaxed" verifier check function
+The big scary formula in Figure 3 is trying to show how to calculate vectors $\mathbf{e}$ and $\mathbf{e}_{j\in[1,d-1]}$. To understand how it's constructed, we take the "relaxed" verifier check function
 
 $$
 \mathsf{V_{NARK}}^{relaxed}(\mathsf{acc}) 
